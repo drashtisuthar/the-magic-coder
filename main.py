@@ -322,10 +322,10 @@ def contact():
             resend.api_key = os.environ.get("RESEND_API_KEY")
 
             resend.Emails.send({
-                "from": "onboarding@resend.dev",
-                # "to": ["drashtisuthar110@gmail.com"],
-                # "from": "The Magiccoder Flask Project - Contact Mail",
-                "to": ["magiccoder10@gmail.com"],
+                # "from": "onboarding@resend.dev",
+                "from": "The Magiccoder Flask Project - Contact Mail",
+                "to": ["drashtisuthar110@gmail.com"],
+                # "to": ["magiccoder10@gmail.com"],
                 "subject": "New message from " + name,
                 "html": f"""
                     <h3>New Contact Form Message</h3>
