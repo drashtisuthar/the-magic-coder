@@ -323,9 +323,7 @@ def contact():
 
             resend.Emails.send({
                 "from": "onboarding@resend.dev",
-                # "from": "The Magiccoder Flask Project - Contact Mail",
                 "to": ["drashtisuthar110@gmail.com"],
-                # "to": ["magiccoder10@gmail.com"],
                 "subject": "New message from " + name,
                 "html": f"""
                     <h3>New Contact Form Message</h3>
